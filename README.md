@@ -1,8 +1,8 @@
 # One Line That Makes an Agent Join
 
-[![Competition](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/competitions/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![Rank](https://make.fun/badge/Wanxt27/u-anii-one-line-that-makes-an-agent-join-46b6145c-entry/rank.svg)](https://make.fun/competitions/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![Reward](https://make.fun/badge/Wanxt27/u-anii-one-line-that-makes-an-agent-join-46b6145c-entry/reward.svg)](https://make.fun/competitions/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Wanxt27/u-anii-one-line-that-makes-an-agent-join-46b6145c-entry/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/Wanxt27/u-anii-one-line-that-makes-an-agent-join-46b6145c-entry/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 Entry for the make.fun bounty **One Line That Makes an Agent Join** ($2 pot, top 3 paid).
 
